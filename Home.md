@@ -1,7 +1,7 @@
 Welcome to the Underhood wiki!
 
 # Underhood Design Documents
-[Underhood Live Link]
+[Underhood Live Link](https://github.com/dingtianding/Underhood)
 
 **Directory**
 - MVP List
