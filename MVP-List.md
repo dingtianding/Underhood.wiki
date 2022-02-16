@@ -16,8 +16,8 @@ Users can make searches and view an "explore" page, individual user profiles, an
 - Logged in users can create new chirps and edit or delete their own chirps
 - Logged in and logged out users can see recent chirps on the "explore" page
 
-***
-Users can view all chirps made by a specific user
+
+- Users can view all chirps made by a specific user
 
 **4. Transfer & Order (2 days)**
 Logged in users can follow other users
