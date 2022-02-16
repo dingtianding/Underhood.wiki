@@ -3,7 +3,7 @@ Welcome to the Underhood wiki!
 # Underhood Design Documents
 [Underhood Live Link](https://github.com/dingtianding/Underhood..)
 
-**Directory**
+## Directory 
 - [MVP List](https://github.com/dingtianding/Underhood/wiki/MVP-List)
 - Schema
 - Sample State
