@@ -36,7 +36,7 @@ Users can add or delete coins on their watchlist
 
 **7. Production README (0.5 days)**
 
-#Bonus
+# Bonus
 News
 
 
