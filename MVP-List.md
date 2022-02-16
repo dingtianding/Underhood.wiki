@@ -13,8 +13,10 @@ Users cannot use certain features without logging in (creating or deleting chirp
 Users can make searches and view an "explore" page, individual user profiles, and specific chirps without logging in.
 
 **3. Portfolio (3 days)**
-Logged in users can create new chirps and edit or delete their own chirps
-Logged in and logged out users can see recent chirps on the "explore" page
+- Logged in users can create new chirps and edit or delete their own chirps
+- Logged in and logged out users can see recent chirps on the "explore" page
+
+***
 Users can view all chirps made by a specific user
 
 **4. Transfer & Order (2 days)**
