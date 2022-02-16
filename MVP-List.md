@@ -1,7 +1,8 @@
 Welcome to the Underhood wiki!
-ChirpApp is a clone of Twitter - a social media application allowing users to write short snippets of text ("chirps") that can be viewed, liked, shared, and responded to by other users.
+Underhood is a clone of Robinhood - a a brokerage app that offers trading services for stocks, options, ETFs, and cryptocurrency.
 
-1. Hosting on Heroku (0.5 days)
+**1. Hosting on Heroku (0.5 days)**
+
 2. Splash/Authentication (2 days)
 Landing page from navigating to the root route will differ between logged in and logged out users
 Users can sign up for new accounts, sign in to existing accounts, and log out from the current user
@@ -31,14 +32,8 @@ The current string and results for other users display in search suggestions
 Clicking a user in search suggestions takes you to that user's profile
 Clicking the search string or pressing enter takes you to a search landing page with sections for matching users and chirps including that string
 7. Production README (0.5 days)
+
 Bonus
-Search by hashtags
-Users search by hashtags rather than searching through entire chirp text
-chirps will be associated with the included hashtags for faster search
-Rechirps & 'quote' chirps
-Users can 'rechirp' (retweet) other user's chirps
-Remixes display on the feed of users following the remixing user, and on the profile page as though it were a normal chirps
-Remixes indicate that they are remixes and the user that originally posted the chirp
-Cannot like or reply to specifically a remix
-'Quote' chirps are similar to rechirps but with additional text
-'Quote' chirps can be interacted with like other chirps (like/reply)
+News
+-
+
