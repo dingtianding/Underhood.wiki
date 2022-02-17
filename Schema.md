@@ -44,7 +44,7 @@ user\_id|integer|not null, foreign\_key, indexed
 created\_at|datetime|not null
 updated\_at|datetime|not null
 * `watchlist` `belongs_to` `user`
-* `watchlist` `has_many` `watchlisted_stocks`
+* `watchlist` `has_many` `watchlists`
 
 ## `watch`
 **column name**|**data type**|**details**
