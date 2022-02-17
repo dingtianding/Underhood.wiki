@@ -24,9 +24,9 @@ user\_id|integer|not null, foreign\_key, indexed
 cash|integer|not null
 created\_at|datetime|not null
 updated\_at|datetime|not null
-* `watchlist` `belongs_to` `user`
+* `cash` `belongs_to` `user`
 
-## `investmnets`
+## `investments`
 **column name**|**data type**|**details**
 :-----:|:-----:|:-----:
 id|integer|not null, primary key
@@ -67,6 +67,7 @@ market\_value|integer|not null
 created\_at|datetime|not null
 updated\_at|datetime|not null
 * `portfolio` `belongs_to` `user`
+* `portfolio` `has_many` `investments`
 
 ## `order`
 **column name**|**data type**|**details**
