@@ -38,6 +38,7 @@ investment\_symbol|string|not null
 market_value|integer|not null
 created\_at|datetime|not null
 updated\_at|datetime|not null
+* `investments` `belongs_to` `portfolio`
 
 ## `order`
 **column name**|**data type**|**details**
