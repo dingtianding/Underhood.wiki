@@ -5,7 +5,7 @@ Welcome to the Underhood wiki!
 
 ## Directory 
 - [MVP List](https://github.com/dingtianding/Underhood/wiki/MVP-List)
-- Schema
+- [Schema](https://github.com/dingtianding/Underhood/wiki/Schema)
 - Sample State
 - Frontend Routes
 - Backend Routes
