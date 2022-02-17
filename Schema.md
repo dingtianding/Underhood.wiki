@@ -16,15 +16,18 @@ updated\_at|datetime|not null
 * `user` `has_many` `fund_transfers`
 * `user` `has_many` `orders`
 
-## `cash`
+## `portfolio`
 **column name**|**data type**|**details**
 :-----:|:-----:|:-----:
 id|integer|not null, primary key
 user\_id|integer|not null, foreign\_key, indexed
-cash|integer|not null
+investment\_id|integer|not null, foreign\_key, indexed
+num\_shares|integer|not null
+market\_value|integer|not null
 created\_at|datetime|not null
 updated\_at|datetime|not null
-* `cash` `belongs_to` `user`
+* `portfolio` `belongs_to` `user`
+* `portfolio` `has_many` `investments`
 
 ## `investments`
 **column name**|**data type**|**details**
@@ -35,6 +38,41 @@ investment\_symbol|string|not null
 market_value|integer|not null
 created\_at|datetime|not null
 updated\_at|datetime|not null
+
+## `order`
+**column name**|**data type**|**details**
+:-----:|:-----:|:-----:
+id|integer|not null, primary key
+investment\_id|integer|not null, foreign\_key, indexed
+user\_id|integer|not null, foreign\_key, indexed
+num\_shares|integer|not null
+market\_price|integer|not null
+created\_at|datetime|not null
+updated\_at|datetime|not null
+* `order` `belongs_to` `user`
+
+## `cash`
+**column name**|**data type**|**details**
+:-----:|:-----:|:-----:
+id|integer|not null, primary key
+user\_id|integer|not null, foreign\_key, indexed
+cash|integer|not null
+created\_at|datetime|not null
+updated\_at|datetime|not null
+* `cash` `belongs_to` `user`
+
+## `fund_transfer`
+**column name**|**data type**|**details**
+:-----:|:-----:|:-----:
+id|integer|not null, primary key
+user\_id|integer|not null, foreign\_key, indexed
+wallet\_id|integer|not null, foreign\_key, indexed
+transfer\_type|string|not null
+amount|integer|not null
+created\_at|datetime|not null
+updated\_at|datetime|not null
+* validates `:transfer_type`, `inclusions: {in: %w(withdraw deposit)}`
+* `fund_transfer` `belongs_to` `user`
 
 ## `watchlist`
 **column name**|**data type**|**details**
@@ -56,40 +94,3 @@ created\_at|datetime|not null
 updated\_at|datetime|not null
 * `watch` `belongs_to` `watchlist`
 
-## `portfolio`
-**column name**|**data type**|**details**
-:-----:|:-----:|:-----:
-id|integer|not null, primary key
-user\_id|integer|not null, foreign\_key, indexed
-investment\_id|integer|not null, foreign\_key, indexed
-num\_shares|integer|not null
-market\_value|integer|not null
-created\_at|datetime|not null
-updated\_at|datetime|not null
-* `portfolio` `belongs_to` `user`
-* `portfolio` `has_many` `investments`
-
-## `order`
-**column name**|**data type**|**details**
-:-----:|:-----:|:-----:
-id|integer|not null, primary key
-investment\_id|integer|not null, foreign\_key, indexed
-user\_id|integer|not null, foreign\_key, indexed
-num\_shares|integer|not null
-market\_price|integer|not null
-created\_at|datetime|not null
-updated\_at|datetime|not null
-* `order` `belongs_to` `user`
-
-## `fund_transfer`
-**column name**|**data type**|**details**
-:-----:|:-----:|:-----:
-id|integer|not null, primary key
-user\_id|integer|not null, foreign\_key, indexed
-wallet\_id|integer|not null, foreign\_key, indexed
-transfer\_type|string|not null
-amount|integer|not null
-created\_at|datetime|not null
-updated\_at|datetime|not null
-* validates `:transfer_type`, `inclusions: {in: %w(withdraw deposit)}`
-* `fund_transfer` `belongs_to` `user`
