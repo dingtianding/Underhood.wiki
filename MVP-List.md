@@ -21,21 +21,21 @@ Underhood is a clone of Robinhood - a a brokerage app that offers trading servic
 - Logged in users can buy and sell investments in 'orders'
 - Logged in users can see Buying Power and investment graph update based on portfolio worth
 
-**5. Search 2 days)**
+**5. Search (2 days)**
 - Users can search for investments for transaction or to put on their watchlist
 - Users can see real time market pricing of investments
+
+**6. Pages (1 days)**
 - Clicking a investment in search suggestions takes you to that investment's page
 - Clicking the search string or pressing enter takes you to a search landing page with sections for matching investments including that string
-
-
-
 
 **7. Production README (0.5 days)**
 
 # Bonus
-**6. Sidebar (1 day)**
+**Sidebar**
 - Users can view their investments displayed in different time intervals
 - Users can add or delete investments on their watchlist
-News
+**News**
+- Users can see list of current events
 
 
