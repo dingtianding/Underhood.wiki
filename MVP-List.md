@@ -20,6 +20,7 @@ Underhood is a clone of Robinhood - a a brokerage app that offers trading servic
 - Logged in users can Users can deposit and withdraw funds in 'cash'
 - Logged in users can buy and sell investments in 'orders'
 - Logged in users can see Buying Power and investment graph update based on portfolio worth
+- This MVP will have full CRUD operations and should update the each user's portfolio on request
 
 **5. Search (2 days)**
 - Users can search for investments for transaction or to put on their watchlist
