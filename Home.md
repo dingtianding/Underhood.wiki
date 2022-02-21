@@ -8,6 +8,6 @@ Welcome to the Underhood wiki!
 - [Schema](https://github.com/dingtianding/Underhood/wiki/Schema)
 - [Backend Routes](https://github.com/dingtianding/Underhood/wiki/Backend-Routes)
 - Frontend Routes
-- Sample State
+- [Sample State](https://github.com/dingtianding/Underhood/wiki/Sample-State)
 
 
