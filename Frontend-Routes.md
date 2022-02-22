@@ -36,4 +36,7 @@
   * `buyingPower`
   * `history`
   * `transferForm`
+* `/search`
+  * `SearchBar`
+  * `ResultsTab`
 
