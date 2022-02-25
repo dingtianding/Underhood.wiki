@@ -2,14 +2,14 @@
 **column name**|**data type**|**details**
 :-----:|:-----:|:-----:
 `id`|integer|not null, primary key
-`first\_name`|string|not null
-`last\_name`|string|not null
+`first_name`|string|not null
+`last_name`|string|not null
 `email`|string|not null, unique, indexed
-`password\_digest`|string|not null
-`session\_token`|string|not null, unique, indexed
+`password_digest`|string|not null
+`session_token`|string|not null, unique, indexed
 `birthdate`|datetime|not null
-`created\_at`|datetime|not null
-`updated\_at`|datetime|not null
+`created_at`|datetime|not null
+`updated_at`|datetime|not null
 * `user` `has_one` `portfolio`
 * `user` `has_one` `cash`
 * `user` `has_many` `watchlists`
@@ -20,12 +20,12 @@
 **column name**|**data type**|**details**
 :-----:|:-----:|:-----:
 `id`|integer|not null, primary key
-`user\_id`|integer|not null, foreign\_key, indexed
-`investment\_id`|integer|not null, foreign\_key, indexed
-`num\_shares`|integer|not null
-`market\_value`|integer|not null
-`created\_at`|datetime|not null
-`updated\_at`|datetime|not null
+`user_id`|integer|not null, foreign\_key, indexed
+`investment_id`|integer|not null, foreign\_key, indexed
+`num_shares`|integer|not null
+`market_value`|integer|not null
+`created_at`|datetime|not null
+`updated_at`|datetime|not null
 * `portfolio` `belongs_to` `user`
 * `portfolio` `has_many` `investments`
 
@@ -34,44 +34,44 @@
 :-----:|:-----:|:-----:
 `id`|integer|not null, primary key
 `investment`|string|not null
-`investment\_symbol`|string|not null
+`investment_symbol`|string|not null
 `market_value`|integer|not null
-`created\_at`|datetime|not null
-`updated\_at`|datetime|not null
+`created_at`|datetime|not null
+`updated_at`|datetime|not null
 * `investments` `belongs_to` `portfolio`
 
 ## `order`
 **column name**|**data type**|**details**
 :-----:|:-----:|:-----:
 `id`|integer|not null, primary key
-`investment\_id`|integer|not null, foreign\_key, indexed
-`user\_id`|integer|not null, foreign\_key, indexed
-`num\_shares`|integer|not null
-`market\_price`|integer|not null
-`created\_at`|datetime|not null
-`updated\_at`|datetime|not null
+`investment_id`|integer|not null, foreign\_key, indexed
+`user_id`|integer|not null, foreign\_key, indexed
+`num_shares`|integer|not null
+`market_price`|integer|not null
+`created_at`|datetime|not null
+`updated_at`|datetime|not null
 * `order` `belongs_to` `user`
 
 ## `wallet`
 **column name**|**data type**|**details**
 :-----:|:-----:|:-----:
 `id`|integer|not null, primary key
-`user\_id`|integer|not null, foreign\_key, indexed
+`user_id`|integer|not null, foreign\_key, indexed
 `balance`|integer|not null
-`created\_at`|datetime|not null
-`updated\_at`|datetime|not null
+`created_at`|datetime|not null
+`updated_at`|datetime|not null
 * `wallet` `belongs_to` `user`
 
 ## `fund_transfer`
 **column name**|**data type**|**details**
 :-----:|:-----:|:-----:
 `id`|integer|not null, primary key
-`user\_id`|integer|not null, foreign\_key, indexed
-`wallet\_id`|integer|not null, foreign\_key, indexed
-`transfer\_type`|string|not null
+`user_id`|integer|not null, foreign\_key, indexed
+`wallet_id`|integer|not null, foreign\_key, indexed
+`transfer_type`|string|not null
 `amount`|integer|not null
-`created\_at`|datetime|not null
-`updated\_at`|datetime|not null
+`create_at`|datetime|not null
+`updated_at`|datetime|not null
 * validates `:transfer_type`, `inclusions: {in: %w(withdraw deposit)}`
 * `fund_transfer` `belongs_to` `user`
 
@@ -79,9 +79,9 @@
 **column name**|**data type**|**details**
 :-----:|:-----:|:-----:
 `id`|integer|not null, primary key
-`user\_id`|integer|not null, foreign\_key, indexed
-`created\_at`|datetime|not null
-`updated\_at`|datetime|not null
+`user_id`|integer|not null, foreign\_key, indexed
+`created_at`|datetime|not null
+`updated_at`|datetime|not null
 * `watchlist` `belongs_to` `user`
 * `watchlist` `has_many` `watchlists`
 
@@ -89,9 +89,9 @@
 **column name**|**data type**|**details**
 :-----:|:-----:|:-----:
 `id`|integer|not null, primary key
-`investment\_id`|integer|not null, foreign\_key, indexed
-`watchlist`\_id|integer|not null, foreign\_key, indexed
-`created\_at`|datetime|not null
-`updated\_at`|datetime|not null
+`investment_id`|integer|not null, foreign\_key, indexed
+`watchlist`_id|integer|not null, foreign\_key, indexed
+`created_at`|datetime|not null
+`updated_at`|datetime|not null
 * `watch` `belongs_to` `watchlist`
 
