@@ -5,7 +5,7 @@
 `first\_name`|string|not null
 `last\_name`|string|not null
 `email`|string|not null, unique, indexed
-`password`\_digest|string|not null
+`password\_digest'|string|not null
 `session\_token`|string|not null, unique, indexed
 `birthdate`|datetime|not null
 `created\_at`|datetime|not null
