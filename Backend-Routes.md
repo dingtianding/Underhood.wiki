@@ -17,7 +17,7 @@
 
 ### `order`
 * `POST` `api/order` - users can buy investments
-* `DELETE` `api/order/:id` - users can sell investments
+* `PATCH` `api/order/:id` - users can sell investments
 
 ### `portfolio`
 * `GET` `/api/portfolio/:id` - users can view their portfolio
