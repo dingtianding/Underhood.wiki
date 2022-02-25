@@ -1,6 +1,3 @@
-```js
-const SampleState = 
-
 {
     entities: {
         investments: {
