@@ -57,7 +57,7 @@ updated\_at|datetime|not null
 :-----:|:-----:|:-----:
 id|integer|not null, primary key
 user\_id|integer|not null, foreign\_key, indexed
-cash\_balance|integer|not null
+balance|integer|not null
 created\_at|datetime|not null
 updated\_at|datetime|not null
 * `wallet` `belongs_to` `user`
