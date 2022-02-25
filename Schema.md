@@ -52,15 +52,15 @@ created\_at|datetime|not null
 updated\_at|datetime|not null
 * `order` `belongs_to` `user`
 
-## `cash`
+## `wallet`
 **column name**|**data type**|**details**
 :-----:|:-----:|:-----:
 id|integer|not null, primary key
 user\_id|integer|not null, foreign\_key, indexed
-cash|integer|not null
+cash\_balance|integer|not null
 created\_at|datetime|not null
 updated\_at|datetime|not null
-* `cash` `belongs_to` `user`
+* `wallet` `belongs_to` `user`
 
 ## `fund_transfer`
 **column name**|**data type**|**details**
